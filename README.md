@@ -23,3 +23,8 @@ Ten sample programs are available through the right-side combo box, each with a 
 <li>Wikipedia https://en.wikipedia.org/wiki/SYM-1</li>
 <li>Sym 1 manuals, schematics and cards http://retro.hansotten.nl/6502-sbc/synertek-sym-ktm/sym-1/sym-1-manuals-and-ref-cards/</li>
 <li>A huge collections of papers, code and examples https://6502.org/trainers/synertek/</li>
+
+<h2>Updates</h2>
+<b>V. 0.2 December 21st, 2026:</b>
+<li>board layout is now more similar to the original SYM1</li>
+<li>minor updates and bug fixes in the sample code.</li>
